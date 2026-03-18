@@ -1,0 +1,50 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "files"
+public_folder: "/files"
+
+collections:
+
+  - name: "research"
+    label: "Research"
+    files:
+      - file: "content/research/index.json"
+        label: "Research List"
+        name: "research"
+        fields:
+          - label: "Items"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Status", name: "status", widget: "string" }
+              - { label: "Year", name: "year", widget: "number" }
+
+  - name: "projects"
+    label: "Projects"
+    files:
+      - file: "content/projects/index.json"
+        label: "Projects List"
+        name: "projects"
+        fields:
+          - label: "Items"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Abstract", name: "abstract", widget: "text" }
+
+  - name: "achievements"
+    label: "Achievements"
+    files:
+      - file: "content/achievements/index.json"
+        label: "Achievements List"
+        name: "achievements"
+        fields:
+          - label: "Items"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
